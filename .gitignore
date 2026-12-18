@@ -5,3 +5,6 @@ obj/
 .vs/
 appsettings.Development.json
 wwwroot/images/
+
+# Azure App Settings (may contain real secrets)
+azure-app-settings.json
